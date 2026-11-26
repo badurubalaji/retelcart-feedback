@@ -1,0 +1,30 @@
+name: Something isn't working
+description: A screen, button, bill or report that doesn't behave as it should
+labels: [feedback, bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out customer details, passwords and anything private.
+  - type: input
+    id: page
+    attributes:
+      label: Where in RetelCart?
+      placeholder: e.g. Till, Products, Close shift
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened?
+      placeholder: "1. Scanned a barcode\n2. Pressed F12\n3. The payment screen didn't open"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options: [Desktop or laptop, Tablet, Phone]
