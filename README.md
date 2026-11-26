@@ -10,7 +10,7 @@ RetelCart is free during early access, and this is where we hear from the shops 
 
 Issues here are **public**. Please don't include customer names, phone numbers, prices
 you'd rather keep private, passwords, or anything else confidential. For private matters,
-email hello@ashulabs.com.
+email hello@retelcart.com.
 
 The **Feedback** button inside the app (top bar) opens a new issue here with the page and
 app version already filled in.
